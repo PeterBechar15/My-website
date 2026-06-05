@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SDG 17: Capacity Building Framework & Technical Cooperation</title>
+    <style>
+        :root {
+            --sdg-navy: #0F172A;
+            --sdg-light-blue: #0284C7;
+            --un-gold: #D97706;
+            --bg-base: #F8FAFC;
+            --bg-card: #FFFFFF;
+            --text-dark: #1E293B;
+            --text-muted: #475569;
+            --border-color: #E2E8F0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-base);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* --- Header Section --- */
+        header {
+            background: linear-gradient(135deg, var(--sdg-navy) 0%, #0369A1 100%);
+            color: white;
+            padding: 4rem 1.5rem;
+            text-align: center;
+        }
+
+        .header-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .pillar-badge {
+            display: inline-block;
+            background-color: rgba(2, 132, 199, 0.3);
+            color: #38BDF8;
+            border: 1px solid #0284C7;
+            font-size: 0.85rem;
+            font-weight: 700;
+            padding: 0.35rem 0.75rem;
+            border-radius: 6px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 1rem;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            letter-spacing: -0.025em;
+        }
+
+        header p {
+            font-size: 1.15rem;
+            color: #BAE6FD;
+        }
+
+        /* --- Main Layout --- */
+        main {
+            max-width: 1100px;
+            margin: 3rem auto;
+            padding: 0 1.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 3rem;
+        }
+
+        /* Split Feature Section */
+        .split-section {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 2.5rem;
+            align-items: center;
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 2.5rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+        }
+
+        .split-text h2 {
+            font-size: 1.75rem;
+            color: var(--sdg-navy);
+            margin-bottom: 1rem;
+        }
+
+        .split-text p {
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+        }
+
+        .official-text-box {
+            background-color: var(--bg-base);
+            border-left: 4px solid var(--un-gold);
+            padding: 1.25rem;
+            border-radius: 0 8px 8px 0;
+            margin-bottom: 1.5rem;
+        }
+
+        .official-text-box em {
+            display: block;
+            font-style: normal;
+            font-weight: 700;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            color: var(--un-gold);
+            margin-bottom: 0.25rem;
+        }
+
+        .official-text-box p {
+            font-size: 0.95rem;
+            color: var(--text-dark);
+            line-height: 1.5;
+            margin-bottom: 0;
+        }
+
+        .split-image {
+            width: 100%;
+            height: 100%;
+            min-height: 300px;
+            border-radius: 12px;
+            object-fit: cover;
+        }
+
+        /* Core Elements Grid */
+        .framework-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .framework-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 1.75rem;
+        }
+
+        .framework-card h3 {
+            font-size: 1.2rem;
+            color: var(--sdg-navy);
+            margin-bottom: 0.75rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .framework-card p {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+        }
+
+        /* --- Footer Section --- */
+        footer {
+            background-color: var(--sdg-navy);
+            color: #94A3B8;
+            padding: 2.5rem 1.5rem;
+            text-align: center;
+            border-top: 4px solid var(--un-gold);
+        }
+
+        footer p a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        footer p a:hover {
+            text-decoration: underline;
+        }
+
+        /* --- Responsive Styles --- */
+        @media (max-width: 768px) {
+            .split-section {
+                grid-template-columns: 1fr;
+                padding: 1.5rem;
+            }
+            .split-image {
+                min-height: 220px;
+                height: 220px;
+            }
+            header h1 {
+                font-size: 1.85rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Block -->
+    <header>
+        <div class="header-content">
+            <span class="pillar-badge">Strategic Pillar 3</span>
+            <h1>SDG 17: Capacity Building</h1>
+            <p>Enhancing international support to execute targeted national development plans.</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Official Target & Narrative Section -->
+        <section class="split-section">
+            <div class="split-text">
+                <h2>Human & Institutional Capital</h2>
+                <p>Capacity building forms the infrastructure of sustainable progress. Without trained local experts, stable institutional governance, and technical cross-training, investments in clean water, green grids, or educational infrastructure cannot scale reliably over long generational timelines.</p>
+                
+                <div class="official-text-box">
+                    <em>Official UN Target 17.9</em>
+                    <p>"Enhance international support for implementing effective and targeted capacity-building in developing countries to support national plans to implement all the Sustainable Development Goals, including through North-South, South-South and triangular cooperation."</p>
+                </div>
+
+                <div class="official-text-box" style="border-left-color: var(--sdg-light-blue);">
+                    <em style="color: var(--sdg-light-blue);">Official Indicator 17.9.1</em>
+                    <p>Dollar value of financial and technical assistance (including through North-South, South-South and triangular cooperation) committed to developing countries.</p>
+                </div>
+            </div>
+            
+            <!-- Live image representing human skill-sharing/capacity development in field settings -->
+            <img class="split-image" 
+                 src="https://unsplash.com" 
+                 alt="Diverse team of engineers and operators discussing system architecture blueprints during a local field training session">
+        </section>
+
+        <!-- Operational Focus Areas -->
+        <section>
+            <h2 style="font-size: 1.5rem; margin-bottom: 1.5rem; color: var(--sdg-navy);">Core Operational Frameworks</h2>
+            <div class="framework-grid">
+                
+                <div class="framework-card">
+                    <h3>💡 Technical Assistance Transfer</h3>
+                    <p>Deploying specialized human capital, academic experts, and engineering consultancies to train local workforces on modern data tracking systems and macro-infrastructure projects.</p>
+                </div>
+
+                <div class="framework-card">
+                    <h3>🏛️ Institutional Strengthening</h3>
+                    <p>Formulating rigorous internal legal frameworks, tax collection procedures, and regulatory parameters inside developing governments to minimize economic leakage and enhance baseline stability.</p>
+                </div>
+
+                <div class="framework-card">
+                    <h3>🌍 Tripartite Cooperation Models</h3>
+                    <p>Leveraging North-South, South-South, and triangular cooperation paradigms to share practical, regional development insights that bypass traditional top-down aid models.</p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Documentation Node -->
+    <footer>
+        <p>Data Reference Architecture: <a href="https://un.org" target="_blank" rel="noopener">Official United Nations SDG 17 Target Registry</a></p>
+    </footer>
+
+</body>
+</html>

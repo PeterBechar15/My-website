@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SDG 17: Multilateral Trade Systems & Global Market Equity</title>
+    <style>
+        :root {
+            --sdg-navy: #0F172A;
+            --sdg-teal: #0D9488;
+            --un-blue: #009EDB;
+            --bg-base: #F8FAFC;
+            --bg-card: #FFFFFF;
+            --text-dark: #1E293B;
+            --text-muted: #475569;
+            --border-color: #E2E8F0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-base);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* --- Header Banner --- */
+        header {
+            background: linear-gradient(135deg, var(--sdg-navy) 0%, #115E59 100%);
+            color: white;
+            padding: 4rem 1.5rem;
+            text-align: center;
+        }
+
+        .header-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .pillar-badge {
+            display: inline-block;
+            background-color: rgba(13, 148, 136, 0.2);
+            color: #2DD4BF;
+            border: 1px solid var(--sdg-teal);
+            font-size: 0.85rem;
+            font-weight: 700;
+            padding: 0.35rem 0.75rem;
+            border-radius: 6px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 1rem;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            letter-spacing: -0.025em;
+        }
+
+        header p {
+            font-size: 1.15rem;
+            color: #CCFBF1;
+        }
+
+        /* --- Main Context Content --- */
+        main {
+            max-width: 1200px;
+            margin: 4rem auto;
+            padding: 0 1.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 4rem;
+        }
+
+        .intro-block {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .intro-block h2 {
+            font-size: 2rem;
+            color: var(--sdg-navy);
+            margin-bottom: 1rem;
+        }
+
+        .intro-block p {
+            color: var(--text-muted);
+        }
+
+        /* --- Trade Matrix Cards Grid --- */
+        .trade-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+        }
+
+        .trade-card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card-image {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .card-body {
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .target-id {
+            display: inline-block;
+            background-color: #F0FDFA;
+            color: var(--sdg-teal);
+            font-weight: 700;
+            font-size: 0.85rem;
+            padding: 0.25rem 0.6rem;
+            border-radius: 4px;
+            border: 1px solid #99F6E4;
+            align-self: flex-start;
+            margin-bottom: 1rem;
+        }
+
+        .card-body h3 {
+            font-size: 1.35rem;
+            color: var(--sdg-navy);
+            margin-bottom: 0.75rem;
+        }
+
+        .card-body p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+            flex-grow: 1;
+        }
+
+        /* --- Data Metric Table Box --- */
+        .indicator-box {
+            background-color: var(--bg-base);
+            border-top: 2px solid var(--border-color);
+            padding: 1rem 0 0 0;
+            margin-top: auto;
+        }
+
+        .indicator-box strong {
+            display: block;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            color: var(--sdg-navy);
+            letter-spacing: 0.05em;
+            margin-bottom: 0.25rem;
+        }
+
+        .indicator-box span {
+            font-size: 0.875rem;
+            color: var(--text-muted);
+        }
+
+        /* --- Footer Section --- */
+        footer {
+            background-color: var(--sdg-navy);
+            color: #94A3B8;
+            padding: 3rem 1.5rem;
+            text-align: center;
+            border-top: 4px solid var(--sdg-teal);
+        }
+
+        footer p a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        footer p a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Accessible Skip Link Context -->
+    <a href="#main-content" style="position: absolute; top: -40px; left: 0; background: var(--sdg-teal); color: white; padding: 8px; z-index: 100; transition: top 0.2s;" onfocus="this.style.top='0'" onblur="this.style.top='-40px'">Skip to main content</a>
+
+    <!-- Header Block -->
+    <header>
+        <div class="header-content">
+            <span class="pillar-badge">Strategic Pillar 4</span>
+            <h1>SDG 17: Equitable Trade Systems</h1>
+            <p>Promoting a universal, rules-based, and open multilateral trading system to empower developing economies.</p>
+        </div>
+    </header>
+
+    <!-- Main Content Dynamic Workspace -->
+    <main id="main-content">
+        
+        <section class="intro-block">
+            <h2>Trade as an Engine for Development</h2>
+            <p>International trade plays a critical role in lifting nations out of poverty. By establishing fair global tariffs and opening up market pathways, the United Nations aims to double the share of global exports coming from Least Developed Countries (LDCs).</p>
+        </section>
+
+        <!-- Trade Pillars Components Grid Layout -->
+        <section class="trade-grid" aria-label="Official Trade Targets">
+            
+            <!-- TARGET 17.10 -->
+            <article class="trade-card">
+                <img class="card-image" src="https://unsplash.com" alt="Large commercial shipping vessel packed with industrial cargo containers traveling open ocean routes">
+                <div class="card-body">
+                    <span class="target-id">Target 17.10</span>
+                    <h3>A Fair Multilateral Trading System</h3>
+                    <p>Promote a universal, rules-based, open, non-discriminatory, and equitable multilateral trading system under the World Trade Organization (WTO), including through the conclusion of negotiations under its Doha Development Agenda.</p>
+                    <div class="indicator-box">
+                        <strong>Official Indicator 17.10.1</strong>
+                        <span>Worldwide weighted tariff-average rates deployed across import/export frameworks.</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- TARGET 17.11 -->
+            <article class="trade-card">
+                <img class="card-image" src="https://unsplash.com" alt="Organized logistics fulfillment hub warehouse with automated infrastructure and boxed goods ready for transit">
+                <div class="card-body">
+                    <span class="target-id">Target 17.11</span>
+                    <h3>Increasing Developing Country Exports</h3>
+                    <p>Significantly increase the exports of developing countries, with a view to doubling the least developed countries’ (LDCs) share of global exports by increasing manufacturing capacity and supply chain access.</p>
+                    <div class="indicator-box">
+                        <strong>Official Indicator 17.11.1</strong>
+                        <span>Developing countries' and least developed countries' percentage share of absolute global export values.</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- TARGET 17.12 -->
+            <article class="trade-card">
+                <img class="card-image" src="https://unsplash.com" alt="Two business professionals shaking hands over a completed cross-border cooperation agreement contract">
+                <div class="card-body">
+                    <span class="target-id">Target 17.12</span>
+                    <h3>Duty-Free & Quota-Free Market Access</h3>
+                    <p>Realize timely implementation of duty-free and quota-free market access on a lasting basis for all least developed countries, consistent with World Trade Organization decisions, ensuring clear rules of origin.</p>
+                    <div class="indicator-box">
+                        <strong>Official Indicator 17.12.1</strong>
+                        <span>Average tariffs faced by developing countries, LDCs, and small island developing States (SIDS).</span>
+                    </div>
+                </div>
+            </article>
+
+        </section>
+    </main>
+
+    <!-- Footer Architecture -->
+    <footer>
+        <p>Data Reference Architecture: <a href="https://un.org" target="_blank" rel="noopener">Official United Nations SDG 17 Target Registry</a> Hub</p>
+    </footer>
+
+</body>
+</html>

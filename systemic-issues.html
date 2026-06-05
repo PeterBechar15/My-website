@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SDG 17: Systemic Issues Design Hub</title>
+    <style>
+        :root {
+            --primary-navy: #0F172A;
+            --systemic-purple: #7C3AED;
+            --bg-base: #F8FAFC;
+            --bg-card: #FFFFFF;
+            --text-dark: #1E293B;
+            --text-muted: #475569;
+            --border-muted: #E2E8F0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: system-ui, -apple-system, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-base);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* --- Hero Dashboard Banner --- */
+        header {
+            background: linear-gradient(135deg, var(--primary-navy) 0%, #4C1D95 100%);
+            color: white;
+            padding: 5rem 1.5rem;
+            text-align: center;
+        }
+
+        .header-wrap {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .pill {
+            display: inline-block;
+            background-color: rgba(124, 58, 237, 0.2);
+            color: #DDD6FE;
+            border: 1px solid var(--systemic-purple);
+            font-size: 0.85rem;
+            font-weight: 700;
+            padding: 0.35rem 0.75rem;
+            border-radius: 6px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 1.5rem;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            letter-spacing: -0.025em;
+        }
+
+        header p {
+            font-size: 1.15rem;
+            color: #DDD6FE;
+        }
+
+        /* --- Main Framework Area --- */
+        main {
+            max-width: 1200px;
+            margin: 4rem auto;
+            padding: 0 1.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 4rem;
+        }
+
+        /* Responsive Row Card Component */
+        .framework-row {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-muted);
+            border-radius: 16px;
+            overflow: hidden;
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+        }
+
+        .framework-row.flipped {
+            grid-template-columns: 1.2fr 1fr;
+        }
+
+        .row-visual {
+            width: 100%;
+            height: 100%;
+            min-height: 400px;
+            object-fit: cover;
+        }
+
+        .row-body {
+            padding: 3.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .row-body h2 {
+            font-size: 1.75rem;
+            color: var(--primary-navy);
+            font-weight: 700;
+        }
+
+        /* Internal Data Cards */
+        .target-node {
+            background: var(--bg-base);
+            border-left: 4px solid var(--systemic-purple);
+            padding: 1.25rem;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .node-meta {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.5rem;
+            font-size: 0.85rem;
+            font-weight: 700;
+        }
+
+        .node-badge {
+            color: var(--systemic-purple);
+            background-color: #F5F3FF;
+            padding: 0.15rem 0.5rem;
+            border-radius: 4px;
+            border: 1px solid #C4B5FD;
+        }
+
+        .node-indicator {
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .target-node p {
+            font-size: 0.95rem;
+            color: var(--text-dark);
+        }
+
+        /* --- Footer --- */
+        footer {
+            background-color: var(--primary-navy);
+            color: #94A3B8;
+            padding: 3rem 1.5rem;
+            text-align: center;
+            border-top: 4px solid var(--systemic-purple);
+        }
+
+        footer a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        /* --- Tablet & Mobile Responsiveness --- */
+        @media (max-width: 968px) {
+            .framework-row, .framework-row.flipped {
+                grid-template-columns: 1fr;
+            }
+            .row-visual {
+                height: 250px;
+                min-height: 250px;
+            }
+            .row-body {
+                padding: 2rem 1.5rem;
+            }
+            header h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-wrap">
+            <span class="pill">Systemic Issues Core</span>
+            <h1>SDG 17: Macro Governance Frameworks</h1>
+            <p>Harmonizing policy space, driving structural data innovation, and scaling accountability standards globally.</p>
+        </div>
+    </header>
+
+    <main>
+        
+        <!-- SUB-PILLAR 1: POLICY COHERENCE -->
+        <section class="framework-row">
+            <img class="row-visual" src="https://unsplash.com" alt="International institutional governing chamber representing macro policy coordination">
+            <div class="row-body">
+                <h2>1. Institutional & Policy Coherence</h2>
+                <p style="color: var(--text-muted);">Stabilizing global macroeconomic policies while legally respecting the independent domestic regulatory space of developing governments.</p>
+                
+                <div class="target-node">
+                    <div class="node-meta">
+                        <span class="node-badge">Target 17.13</span>
+                        <span class="node-indicator">Indicator 17.13.1</span>
+                    </div>
+                    <p>Enhance global macroeconomic stability through centralized, transparent policy coordination mechanisms.</p>
+                </div>
+
+                <div class="target-node">
+                    <div class="node-meta">
+                        <span class="node-badge">Target 17.14</span>
+                        <span class="node-indicator">Indicator 17.14.1</span>
+                    </div>
+                    <p>Establish unified policy coherence metrics for long-term sustainable development goals at every governance scale.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SUB-PILLAR 2: DATA & ACCOUNTABILITY -->
+        <section class="framework-row flipped">
+            <img class="row-visual" src="https://unsplash.com" alt="Data analytics screen showing charts and statistical tracking tools representing accountability metrics">
+            <div class="row-body">
+                <h2>2. Data, Analytics & Metrics</h2>
+                <p style="color: var(--text-muted);">Constructing high-fidelity reporting data disaggregated by income, gender, age, and geography to measure systemic progress beyond traditional GDP values.</p>
+                
+                <div class="target-node">
+                    <div class="node-meta">
+                        <span class="node-badge">Target 17.18</span>
+                        <span class="node-indicator">Indicator 17.18.1</span>
+                    </div>
+                    <p>Increase technical capacity support for developing countries to significantly expand the availability of high-quality, real-time reliable data.</p>
+                </div>
+
+                <div class="target-node">
+                    <div class="node-meta">
+                        <span class="node-badge">Target 17.19</span>
+                        <span class="node-indicator">Indicator 17.19.1</span>
+                    </div>
+                    <p>Develop alternative metrics of progress on sustainable development that complement standard gross domestic product frameworks.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Source Data: <a href="https://un.org" target="_blank" rel="noopener">United Nations SDG 17 Framework Registry</a></p>
+    </footer>
+
+</body>
+</html>

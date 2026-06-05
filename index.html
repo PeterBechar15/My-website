@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UN SDG 17: Partnerships for the Goals | Interactive Data & Targets Hub</title>
+    <style>
+        :root {
+            --sdg-navy: #0F172A;
+            --sdg-blue: #1D4ED8;
+            --sdg-accent: #0284C7;
+            --bg-base: #F8FAFC;
+            --bg-surface: #FFFFFF;
+            --text-main: #1E293B;
+            --text-muted: #475569;
+            --border-color: #E2E8F0;
+            --focus-ring: #38BDF8;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-base);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        /* Accessibility: Skip Link */
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            background: var(--sdg-blue);
+            color: white;
+            padding: 8px;
+            z-index: 100;
+            transition: top 0.2s;
+        }
+        .skip-link:focus { top: 0; }
+
+        /* Typography & Structure */
+        header {
+            background: linear-gradient(135deg, var(--sdg-navy) 0%, #1E3A8A 100%);
+            color: white;
+            padding: 3.5rem 1.5rem;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.25rem;
+            font-weight: 800;
+            letter-spacing: -0.025em;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            color: #93C5FD;
+            font-size: 1.125rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Accessible Sticky Navigation Bar */
+        nav {
+            position: sticky;
+            top: 0;
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid var(--border-color);
+            z-index: 10;
+            padding: 0.75rem 1rem;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: var(--text-muted);
+            font-weight: 600;
+            font-size: 0.925rem;
+            padding: 0.5rem 1rem;
+            border-radius: 6px;
+            transition: all 0.2s ease;
+        }
+
+        .nav-link:hover, .nav-link:focus {
+            background-color: var(--bg-base);
+            color: var(--sdg-blue);
+            outline: 2px solid transparent;
+        }
+
+        .nav-link.active {
+            background-color: var(--sdg-blue);
+            color: white;
+        }
+
+        /* Layout Layout Setup */
+        main {
+            max-width: 1200px;
+            margin: 2.5rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .pillar-section {
+            background-color: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 2rem;
+            margin-bottom: 3rem;
+            scroll-margin-top: 5rem;
+        }
+
+        .pillar-title {
+            font-size: 1.5rem;
+            color: var(--sdg-navy);
+            border-left: 5px solid var(--sdg-blue);
+            padding-left: 0.75rem;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Accessible Responsive Tables */
+        .table-responsive {
+            width: 100%;
+            overflow-x: auto;
+            margin-bottom: 2rem;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+            font-size: 0.95rem;
+        }
+
+        th {
+            background-color: #F1F5F9;
+            color: var(--sdg-navy);
+            font-weight: 700;
+            padding: 1rem;
+            border-bottom: 2px solid var(--border-color);
+        }
+
+        td {
+            padding: 1rem;
+            border-bottom: 1px solid var(--border-color);
+            color: var(--text-main);
+            vertical-align: top;
+        }
+
+        tr:last-child td { border-bottom: none; }
+        tr:nth-child(even) { background-color: #F8FAFC; }
+
+        /* Dynamic Tags Layout */
+        .badge {
+            display: inline-block;
+            background-color: #EFF6FF;
+            color: var(--sdg-blue);
+            font-weight: 700;
+            font-size: 0.85rem;
+            padding: 0.25rem 0.6rem;
+            border-radius: 4px;
+            border: 1px solid #BFDBFE;
+        }
+
+        /* Responsive Design Rules */
+        @media (max-width: 768px) {
+            header h1 { font-size: 1.75rem; }
+            .pillar-section { padding: 1.25rem; }
+            table, th, td { font-size: 0.875rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Accessible Skip Link Context -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header>
+        <h1>Goal 17: Partnerships for the Goals</h1>
+        <p>Strengthen the means of implementation and revitalize the Global Partnership for Sustainable Development.</p>
+    </header>
+
+    <!-- Navigation Hub (ARIA Landmark Role used) -->
+    <nav aria-label="SDG 17 Pillars Navigation">
+        <div class="nav-container">
+            <a href="#finance" class="nav-link active" onclick="switchActive(this)">Finance</a>
+            <a href="technology.html" class="nav-link" onclick="switchActive(this)">Technology</a>
+            <a href="capacitybuilding.html" class="nav-link" onclick="switchActive(this)">Capacity Building</a>
+            <a href="trade.html" class="nav-link" onclick="switchActive(this)">Trade</a>
+            <a href="systemic-issues.html" class="nav-link" onclick="switchActive(this)">Systemic Issues</a>
+        </div>
+    </nav>
+
+    <main id="main-content">
+
+        <!-- PILLAR 1: FINANCE -->
+        <section id="finance" class="pillar-section" aria-labelledby="title-finance">
+            <h2 id="title-finance" class="pillar-title">1. Finance Framework</h2>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col" style="width: 15%;">Target ID</th>
+                            <th scope="col" style="width: 45%;">Target Description</th>
+                            <th scope="col" style="width: 40%;">Official Indicators</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="badge">Target 17.1</span></td>
+                            <td>Mobilize domestic resources to improve tax and revenue collection in developing nations.</td>
+                            <td><strong>17.1.1</strong> Total government revenue as a proportion of GDP.<br><strong>17.1.2</strong> Proportion of domestic budget funded by domestic taxes.</td>
+                        </tr>
+                        <tr>
+                            <td><span class="badge">Target 17.2</span></td>
+                            <td>Developed countries to implement fully their official development assistance (ODA) commitments (target: 0.7% GNI).</td>
+                            <td><strong>17.2.1</strong> Net ODA to developing countries as a proportion of OECD Development Assistance Committee (DAC) donors' GNI.</td>
+                        </tr>
+                        <tr>
+                            <td><span class="badge">Target 17.3</span></td>
+                            <td>Mobilize additional financial resources for developing countries from multiple financial sources.</td>
+                            <td><strong>17.3.1</strong> Foreign direct investment (FDI) and official development assistance as share of domestic budget.</td>
+                        </tr>
+                        <tr>
+                            <td><span class="badge">Target 17.4</span></td>
+                            <td>Assist developing countries in attaining long-term debt sustainability through coordinated policies.</td>
+                            <td><strong>17.4.1</strong> Debt service as a proportion of exports of goods and services.</td>
+                        </tr>
+                        <tr>
+                            <td><span class="badge">Target 17.5</span></td>
+                            <td>Adopt and implement investment promotion regimes for least developed countries.</td>
+                            <td><strong>17.5.1</strong> Number of countries that adopt and implement investment promotion regimes for LDCs.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- PILLAR 2: TECHNOLOGY -->
+        <section id="technology" class="pillar-section" aria-labelledby="title-tech">
+            <h2 id="title-tech" class="pillar-title">2. Technology Framework</h2>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col" style="width: 15%;">Target ID</th>
+                            <th scope="col" style="width: 45%;">Target Description</th>
+                            <th scope="col" style="width: 40%;">Official Indicators</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="badge">Target 17.6</span></td>
+                            <td>Enhance North-South, South-South and triangular regional and international cooperation on technology access.</td>
